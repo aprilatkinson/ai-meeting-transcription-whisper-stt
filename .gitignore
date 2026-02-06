@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# notebooks
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
+
+# outputs
+outputs/
+audio/chunks/
